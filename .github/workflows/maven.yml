@@ -3,9 +3,9 @@ name: Java CI with Maven
 # Trigger the pipeline on pushes to the main branch or on pull requests
 on:
   push:
-    branches: [ "main" ]
+    branches: [ "master" ]
   pull_request:
-    branches: [ "main" ]
+    branches: [ "master" ]
 
 jobs:
   build-and-test:
