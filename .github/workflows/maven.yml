@@ -39,4 +39,4 @@ jobs:
       if: always() # Always upload reports even if tests fail
       with:
         name: junit-test-results
-        path: target/surefire-reports/*.xml
+        path: target/surefire-reports/*.xml# Triggering first run
